@@ -1,0 +1,12 @@
+services:
+  statusinvest-bot:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: statusinvest-bot
+    env_file:
+      - .env
+    shm_size: "2gb"
+    restart: "no"
+    volumes:
+      - ./output:/app/output

@@ -1,0 +1,5 @@
+botcity-framework-web
+beautifulsoup4
+lxml
+pandas
+python-dotenv
